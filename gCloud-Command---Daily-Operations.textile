@@ -1,0 +1,7 @@
+//To configure installed gcloud SDK with your glcoud account, use below command and follow the instruction on commandline.
+gcloud init
+
+//Change the default values configured for region and zones
+gcloud config set compute/region NAME
+gcloud config set compute/zone NAME
+
