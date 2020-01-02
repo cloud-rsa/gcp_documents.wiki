@@ -5,3 +5,11 @@ _**gcloud init**_
 _**gcloud config set compute/region NAME**_
 _**gcloud config set compute/zone NAME**_
 
+//If you work with multiple accounts and/or projects, run
+_**gcloud topic configurations **_
+
+//You can also use below command for more option
+_**gcloud help config**_
+_**gcloud --help **_
+_**gcloud topic --help**_
+
